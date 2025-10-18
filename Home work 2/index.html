@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <title>Список дел</title>
+</head>
+<body>
+  <div class="container">
+    <div class="input-container">
+      <input type="text" id="task-input" placeholder="Введите название задачи" />
+      <button id="add-btn">+</button>
+    </div>
+    
+    <div class="filters">
+      <label><input type="radio" name="filter" value="all" checked> Все</label>
+      <label><input type="radio" name="filter" value="active"> Активные</label>
+      <label><input type="radio" name="filter" value="completed"> Выполненные</label>
+    </div>
+
+    <ul id="task-list"></ul>
+
+    <div class="tasks-count" id="tasks-count"></div>
+  </div>
+
+  <script src="main.js"></script>
+</body>
+</html>
